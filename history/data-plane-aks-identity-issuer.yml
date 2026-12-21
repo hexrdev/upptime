@@ -1,7 +1,7 @@
 url: https://oidc-globex-azure.hexr.dev/.well-known/openid-configuration
 status: up
 code: 200
-responseTime: 236
-lastUpdated: 2026-12-20T23:02:59.780Z
+responseTime: 139
+lastUpdated: 2026-12-21T23:02:34.341Z
 startTime: 2026-09-28T01:23:43.016Z
 generator: Upptime <https://github.com/upptime/upptime>
